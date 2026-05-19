@@ -1,0 +1,213 @@
+:root {
+    --bg-primary: #07111f;
+    --bg-secondary: #0d1b2e;
+    --panel: rgba(15, 28, 48, 0.88);
+    --panel-strong: rgba(18, 32, 51, 0.96);
+    --border: rgba(148, 163, 184, 0.18);
+    --border-strong: rgba(45, 212, 255, 0.26);
+    --text: #d8e3f0;
+    --muted: #8ea2b8;
+    --cyan: #2dd4ff;
+    --green: #24d18f;
+    --amber: #f5c542;
+    --red: #ff4d6d;
+    --violet: #9b8cff;
+}
+
+html, body, [data-testid="stAppViewContainer"] {
+    background:
+        linear-gradient(135deg, #07111f 0%, #0a1728 56%, #0b1624 100%) !important;
+    color: var(--text);
+}
+
+.main .block-container {
+    padding-top: 1rem;
+    padding-bottom: 1.8rem;
+    max-width: 1320px;
+}
+
+h1, h2, h3 {
+    letter-spacing: 0;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .85rem 1rem;
+    margin-bottom: .75rem;
+    background: rgba(13, 27, 46, 0.82);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.18);
+}
+
+.title-block h1 {
+    margin: 0;
+    font-size: clamp(1.2rem, 1.9vw, 1.8rem);
+    line-height: 1.15;
+    color: #f8fbff;
+}
+
+.title-block p {
+    margin: .35rem 0 0;
+    color: var(--muted);
+    font-size: .88rem;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .36rem .6rem;
+    border-radius: 999px;
+    background: rgba(36, 209, 143, 0.12);
+    color: #b9ffe2;
+    border: 1px solid rgba(36, 209, 143, 0.28);
+    white-space: nowrap;
+    font-size: .78rem;
+}
+
+.metric-card {
+    min-height: 92px;
+    padding: .78rem .82rem;
+    margin-bottom: .65rem;
+    background: rgba(15, 28, 48, 0.86);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.16);
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: var(--cyan);
+    opacity: .75;
+}
+
+.metric-label {
+    color: var(--muted);
+    font-size: .68rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: .42rem;
+}
+
+.metric-value {
+    font-size: clamp(1.05rem, 1.6vw, 1.48rem);
+    font-weight: 750;
+    line-height: 1.05;
+    color: #f8fbff;
+}
+
+.metric-unit {
+    color: var(--muted);
+    font-size: .78rem;
+    margin-left: .2rem;
+}
+
+.metric-caption {
+    margin-top: .45rem;
+    color: var(--muted);
+    font-size: .74rem;
+}
+
+.panel {
+    padding: 1rem;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 16px 44px rgba(0, 0, 0, 0.18);
+}
+
+.section-title {
+    margin: .25rem 0 .62rem;
+    color: #f8fbff;
+    font-size: .98rem;
+    font-weight: 720;
+}
+
+.soft-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(148, 163, 184, 0.28), transparent);
+    margin: 1rem 0;
+}
+
+.alert-box {
+    padding: .68rem .78rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: rgba(15, 23, 42, 0.60);
+    margin-bottom: .55rem;
+    font-size: .88rem;
+}
+
+.alert-box strong {
+    color: #ffffff;
+}
+
+.alert-info {
+    border-color: rgba(45, 212, 255, 0.26);
+}
+
+.alert-warning {
+    border-color: rgba(245, 197, 66, 0.34);
+}
+
+.alert-error {
+    border-color: rgba(255, 77, 109, 0.42);
+}
+
+.stButton > button,
+[data-testid="stDownloadButton"] button {
+    border-radius: 8px !important;
+    border: 1px solid rgba(45, 212, 255, 0.30) !important;
+    background: linear-gradient(135deg, rgba(45, 212, 255, 0.18), rgba(36, 209, 143, 0.14)) !important;
+    color: #eefaff !important;
+    box-shadow: 0 10px 26px rgba(0,0,0,.22);
+}
+
+.stButton > button:hover,
+[data-testid="stDownloadButton"] button:hover {
+    border-color: rgba(45, 212, 255, 0.60) !important;
+    color: #ffffff !important;
+}
+
+[data-testid="stMetric"] {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: .9rem;
+    border-radius: 8px;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+[data-testid="stExpander"] {
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    background: rgba(15, 28, 48, 0.72) !important;
+}
+
+@media (max-width: 760px) {
+    .app-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .status-pill {
+        white-space: normal;
+    }
+
+    .metric-card {
+        min-height: auto;
+    }
+}

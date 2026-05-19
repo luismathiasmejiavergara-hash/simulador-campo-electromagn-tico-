@@ -1,0 +1,6 @@
+material,resistivity_ohm_m,conductivity_s_m,temp_coeff_per_c,relative_permeability,density_kg_m3,thermal_conductivity_w_mk,hysteresis_coeff,eddy_current_coeff,max_current_density_a_mm2,category
+Cobre,1.68e-8,5.96e7,0.00393,0.999994,8960,401,0.000004,0.00000002,6.0,Conductor premium
+Aluminio,2.82e-8,3.50e7,0.00403,1.000022,2700,237,0.000006,0.00000003,4.0,Conductor ligero
+Plata,1.59e-8,6.30e7,0.00380,0.999980,10490,429,0.000003,0.00000002,6.5,Alta conductividad
+Oro,2.44e-8,4.10e7,0.00340,0.999960,19300,318,0.000004,0.000000025,5.0,Conductor estable
+Hierro,9.71e-8,1.03e7,0.00651,5000.000000,7874,80,0.001800,0.00000320,3.0,Ferromagnetico
